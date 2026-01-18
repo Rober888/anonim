@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A6ALA Access</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            background-color: #ffffff; /* БЕЛЫЙ ФОН */
+            color: #000000; /* ЧЁРНЫЙ ТЕКСТ */
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: 'Courier New', monospace;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 600px;
+            width: 100%;
+            text-align: center;
+        }
+        
+        .logo {
+            font-size: 120px;
+            font-weight: bold;
+            letter-spacing: 0;
+            margin-bottom: 40px;
+            color: #000000; /* ЧЁРНЫЙ */
+            font-family: 'Arial Black', 'Arial Bold', sans-serif;
+            text-transform: uppercase;
+            line-height: 1;
+        }
+        
+        .notice {
+            color: #000000; /* ЧЁРНЫЙ */
+            font-size: 18px;
+            line-height: 1.5;
+            margin-bottom: 60px;
+            font-family: 'Courier New', monospace;
+            border-top: 1px solid #333;
+            border-bottom: 1px solid #333;
+            padding: 15px 0;
+        }
+        
+        .access-message {
+            color: #000000; /* ЧЁРНЫЙ */
+            font-size: 24px;
+            margin-top: 80px;
+            font-family: 'Courier New', monospace;
+            letter-spacing: 0.5px;
+        }
+        
+        .logo, .notice, .access-message {
+            text-shadow: none;
+            font-weight: normal;
+        }
+        
+        .notice strong {
+            color: #000000; /* ЧЁРНЫЙ */
+            font-weight: normal;
+        }
+        
+        /* Убираем эффекты старого монитора */
+        body::before, .scan-line {
+            display: none;
+        }
+        
+        /* Адаптивность */
+        @media (max-width: 768px) {
+            .logo {
+                font-size: 80px;
+            }
+            
+            .notice {
+                font-size: 16px;
+            }
+            
+            .access-message {
+                font-size: 20px;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .logo {
+                font-size: 60px;
+            }
+            
+            .notice {
+                font-size: 14px;
+            }
+            
+            .access-message {
+                font-size: 18px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="logo">A6ALA</div>
+        
+        <div class="notice">
+            <strong>The administration is not responsible for words/insults/media.</strong>
+        </div>
+        
+        <div class="access-message">
+            You don't have an access key
+        </div>
+    </div>
+</body>
+</html>
